@@ -1,2 +1,0 @@
-Records read: 0, lines rejected: 0
-No valid records; nothing to bill.
