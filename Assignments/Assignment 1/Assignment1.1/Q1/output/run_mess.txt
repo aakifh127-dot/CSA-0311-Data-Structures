@@ -1,0 +1,33 @@
+Line 8 rejected: expected 5 fields: id name meal qty rate
+Line 10 rejected: meal must be B, L or D
+Records read: 10, lines rejected: 2
+
+ID     Name         Meal Qty     Rate
+1001   Arun         B      1    30.00
+1002   Bhavana      L      1    60.00
+1003   Charan       D      2    50.00
+1001   Arun         L      1    60.00
+1004   Deepa        B      2    30.00
+1002   Bhavana      D      1    50.00
+1005   Farhan       L      2    60.00
+1004   Deepa        D      1    50.00
+1001   Arun         D      1    50.00
+1003   Charan       L      1    60.00
+
+--- Bills: array of structures ---
+1001   Arun             140.00
+1002   Bhavana          110.00
+1003   Charan           160.00
+1004   Deepa            110.00
+1005   Farhan           120.00
+Students: 5
+Highest bill: Charan (ID 1003) Rs. 160.00
+
+--- Bills: parallel arrays ---
+Students: 5
+Highest bill: Charan (ID 1003) Rs. 160.00
+
+Bytes: array of structures=440, parallel (id,qty,rate)=120
+
+sizeof(char)=1 int=4 float=4 double=8 MealRecord=44
+offsetof: id=0 name=4 meal=34 qty=36 rate=40
