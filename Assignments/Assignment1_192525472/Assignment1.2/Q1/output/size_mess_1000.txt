@@ -1,0 +1,14 @@
+Records read: 1000, lines rejected: 0
+
+--- Bills: array of structures ---
+Students: 198
+Highest bill: Farhan_116 (ID 1117) Rs. 1340.00
+
+--- Bills: parallel arrays ---
+Students: 198
+Highest bill: Farhan_116 (ID 1117) Rs. 1340.00
+
+Bytes: array of structures=44000, parallel (id,qty,rate)=12000
+
+sizeof(char)=1 int=4 float=4 double=8 MealRecord=44
+offsetof: id=0 name=4 meal=34 qty=36 rate=40

@@ -1,0 +1,4 @@
+id,name,meal,qty,rate  sizeof=44 padding=1
+meal,id,name,qty,rate  sizeof=48 padding=5
+name,id,qty,rate,meal  sizeof=48 padding=5
+id,qty,rate,name,meal  sizeof=44 padding=1
