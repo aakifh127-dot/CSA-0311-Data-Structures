@@ -1,0 +1,6 @@
+Start         : 101 102 104   (n = 3)
+Insert 103    : 101 102 103 104   (n = 4)
+Search 104    : index 3
+Search 999    : index -1 (not found)
+Delete 102    : 101 103 104   (n = 3)
+Delete 999    : refused, no such record
