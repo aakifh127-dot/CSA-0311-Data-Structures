@@ -1,3 +1,0 @@
-Line 1 rejected: quantity must be greater than 0
-Records read: 0, lines rejected: 1
-No valid records; nothing to bill.
